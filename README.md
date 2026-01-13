@@ -1,5 +1,7 @@
 # mlscpu
 
+You can find a full writeup on `mlscpu` at: [`silentoxygen`](https://silentoxygen.com/posts/002-mlscpu-blog/)
+
 `mlscpu` is a command-line tool for displaying detailed CPU information on **macOS**, inspired by the Linux [`lscpu`](https://man7.org/linux/man-pages/man1/lscpu.1.html) utility.
 
 It aims to provide a familiar, structured, and human-readable CPU report for macOS users — especially those coming from Linux or working in cross-platform environments.
